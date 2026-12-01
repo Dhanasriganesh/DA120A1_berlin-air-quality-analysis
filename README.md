@@ -234,4 +234,4 @@ The project demonstrates the use of data collection, data preprocessing, explora
 
 GitHub: https://github.com/Dhanasriganesh/DA120A1_berlin-air-quality-analysis
 
-please follow above steps ..
+we cant fallow 
