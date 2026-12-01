@@ -228,10 +228,10 @@ Two machine learning models were developed and evaluated. Linear Regression perf
 
 The Streamlit dashboard makes the analysis and prediction results accessible through interactive visualisations.
 
-The project demonstrates the use of data collection, data preprocessing, exploratory data analysis, machine learning, model evaluation, and dashboard development in an end-to-end data science workflow.
+The project demonstrates the use of data collection, data preprocessing, exploratory data analysis, machine learning, model 
 
 ## 13. Repository
 
 GitHub: https://github.com/Dhanasriganesh/DA120A1_berlin-air-quality-analysis
 
-we cant fallow 
+follow folks 
